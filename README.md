@@ -1,4 +1,6 @@
-<!-- GER1E-DOC-SCHEMA: v1 -->
+<!-- GER1E-DOC-SCHEMA: v2 -->
+# Gergő Illy · GER1E
+
 <p align="center">
   <img src="assets/profile-banner-v11.svg" alt="GER1E — threat hunting, CTI, incident response and detection engineering signal banner with dense Matrix rain and John Kiriakou quote" width="100%">
 </p>
@@ -11,7 +13,7 @@
   <a href="https://github.com/ger1e/threat-hunting-lab">LAB</a>
 </sub></p>
 
-<sub><strong>01 // OPERATOR PROFILE</strong></sub>
+## OPERATOR PROFILE
 
 Cyber Threat Hunter with eight years across enterprise security, IAM, SOC operations and incident response. I turn threat intelligence and behavioral hypotheses into falsifiable hunts, evidence-backed detections, attack-path reconstruction and remediation guidance across identity, email, endpoint, cloud and network telemetry.
 
@@ -26,7 +28,7 @@ Cyber Threat Hunter with eight years across enterprise security, IAM, SOC operat
 
 </details>
 
-<sub><strong>02 // PUBLIC SIGNAL</strong></sub>
+## PUBLIC SIGNAL
 
 **[PARA11AX](https://github.com/ger1e/para11ax)** — provenance-first CTI and investigation workbench with fixed provider profiles, Evidence v2, deterministic analysis/reporting, Investigation Workspace v2, explicit coverage failures, and fail-closed egress.
 
@@ -55,7 +57,7 @@ Cyber Threat Hunter with eight years across enterprise security, IAM, SOC operat
 
 <sub>[CATALOG](CATALOG.md) · [PROVIDERS](PROVIDERS.md) · [LAST VERIFIED](LAST-VERIFIED.md)</sub>
 
-<sub><strong>03 // RADAR / INVESTIGATION SURFACE</strong></sub>
+## RADAR / INVESTIGATION SURFACE
 
 **IDENTITY + CLOUD** — OAuth, AiTM and device-code abuse · Conditional Access anomalies · mailbox and privileged-account misuse.
 
@@ -74,7 +76,7 @@ Cyber Threat Hunter with eight years across enterprise security, IAM, SOC operat
 
 </details>
 
-<sub><strong>04 // TECHNOLOGY & METHODS</strong></sub>
+## TECHNOLOGY & METHODS
 
 <sub><strong>PRIMARY STACK</strong> — Microsoft Sentinel · Defender XDR · Defender for Endpoint · Defender for Office 365 · Entra ID · Conditional Access · KQL.</sub>
 
@@ -90,7 +92,7 @@ Cyber Threat Hunter with eight years across enterprise security, IAM, SOC operat
 
 <sub><strong>ADJACENT EXPERIENCE</strong> — Splunk/SPL · QRadar/AQL · CrowdStrike Falcon/FQL · Elastic · Tenable · Qualys · AWS · Linux · Windows · macOS.</sub>
 
-<sub><strong>05 // CERTIFICATIONS & RECOGNITION</strong></sub>
+## CERTIFICATIONS & RECOGNITION
 
 <p align="center">
   <a href="https://www.credly.com/org/comptia/badge/comptia-cysa-ce-certification"><img src="https://images.credly.com/images/dcd99b5b-da24-40a6-9364-62126d590c37/blob" alt="CompTIA CySA+ ce Certification" width="88"></a>
@@ -102,7 +104,7 @@ Cyber Threat Hunter with eight years across enterprise security, IAM, SOC operat
 <strong>ADDITIONAL CREDENTIALS</strong> — MCRTA · CAP · CNSP · Google Cybersecurity Professional Certificate V2.<br/>
 <strong>RECOGNITION</strong> — TryHackMe SAL2 Founding Operator · TryHackMe Top 1% · Credly Top Badge Earner.</sub>
 
-<sub><strong>06 // CAREER VECTOR</strong></sub>
+## CAREER VECTOR
 
 <details>
 <summary><b>Career timeline</b></summary>
@@ -111,7 +113,7 @@ Cyber Threat Hunter with eight years across enterprise security, IAM, SOC operat
 
 </details>
 
-<sub><strong>07 // INTELLIGENCE FABRIC</strong></sub>
+## INTELLIGENCE FABRIC
 
 <sub>[REPO CATALOG](catalog/repos.yaml) · [PROVIDER MAP](catalog/providers.yaml) · [SECURITY ATLAS](SECURITY-REPOS.md) · [API TOOL INDEX](API-TOOLS-REPOS.md)</sub>
 
@@ -120,4 +122,6 @@ Cyber Threat Hunter with eight years across enterprise security, IAM, SOC operat
 
 <p align="center"><img src="assets/footer-terminal-v9.svg" alt="Detection engineering without telemetry is a wish. Intelligence without provenance is a rumor. Automation without context is faster wrongness. Per Aspera Ad Astra." width="100%"></p>
 
-<p align="center"><sub>GER1E // GER1E // MOBILE-SAFE DOCUMENTATION</sub></p>
+---
+
+[Public project index](https://github.com/ger1e?tab=repositories) · [Security intelligence catalog](CATALOG.md)
